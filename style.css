@@ -1,0 +1,27 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(185, 137, 77);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.spiner{
+    height: 7rem;
+    width: 7rem;
+    border: 1.5rem solid cyan;
+    border-top: 1.5rem solid coral;
+    border-radius: 50%;
+    animation: loader 2s linear 1s infinite;
+}
+
+@keyframes loader {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
